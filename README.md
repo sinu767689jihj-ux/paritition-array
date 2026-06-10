@@ -1,1 +1,0 @@
-# paritition-array
